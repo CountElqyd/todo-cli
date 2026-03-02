@@ -1,0 +1,46 @@
+# TODO CLI Configuration File
+# Copy this file to ~/.todocli.cfg and customize as needed
+# All settings are optional - defaults will be used if not specified
+
+# Maximum task text length (1-1000 characters)
+# Default: 500
+MAX_LENGTH=500
+
+# Text editor for 'todo edit' command
+# Default: $EDITOR environment variable or 'vim'
+EDITOR=vim
+
+# Color output control
+# Options: auto (default), always, never
+# Default: auto (colors enabled if terminal supports them)
+COLORS=auto
+
+# Timestamp display format
+# Options: relative (default), absolute, none
+#   relative: "5m ago", "2h ago", "3d ago"
+#   absolute: "2025-03-02 14:30"
+#   none: no timestamps shown
+# Default: relative
+DATE_FORMAT=relative
+
+# Default view when running 'todo' or 'todo list'
+# Options: pending (default), all
+#   pending: show only pending tasks
+#   all: show both pending and completed tasks
+# Default: pending
+DEFAULT_VIEW=pending
+
+# Confirm destructive operations (done/delete)
+# Options: true (default), false
+# Default: true
+CONFIRM_OPERATIONS=true
+
+# Confirm when clearing completed tasks
+# Options: true (default), false
+# Default: true
+CONFIRM_CLEAR=true
+
+# Truncate long task text in list view to fit terminal width
+# Options: true (default), false
+# Default: true
+TRUNCATE_TEXT=true
